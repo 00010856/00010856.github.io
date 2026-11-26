@@ -80,7 +80,7 @@ export const projects: Project[] = [
     repo: 'timetable',
     year: '2025–26',
     lang: 'C#',
-    stack: ['ASP.NET Core', 'Clean Architecture', 'EF Core', 'PostgreSQL', 'Expo / React Native', 'TypeScript'],
+    stack: ['ASP.NET Core', 'Clean Architecture', 'EF Core', 'PostgreSQL', 'Expo Router', 'React Native', 'TypeScript', 'expo-notifications'],
     team: { en: 'Team of 4 · M1 term project', fr: 'Équipe de 4 · projet tutoré M1' },
     summary: {
       en: 'Mobile-first companion for UT Capitole’s ADE timetable: sync, campus navigation and time-to-leave alerts.',
@@ -90,12 +90,38 @@ export const projects: Project[] = [
       en: [
         'Scraper signs in to ADE; a sync service normalises events into PostgreSQL',
         'ASP.NET Core REST API in clean architecture layers with EF Core',
-        'Expo / React Native client with day, week and agenda views and travel-time estimates between campuses',
+        'Expo Router client (TypeScript): home, schedule, courses, campus map and settings tabs',
+        'Local notifications for upcoming classes, campus routes with Google Maps directions, light and dark themes',
       ],
       fr: [
         'Un scraper se connecte à ADE ; un service de synchronisation normalise les cours dans PostgreSQL',
         'API REST ASP.NET Core en couches (clean architecture) avec EF Core',
-        'Client Expo / React Native : vues jour, semaine, agenda et estimation des trajets entre campus',
+        'Client Expo Router (TypeScript) : onglets accueil, emploi du temps, cours, carte des campus et réglages',
+        'Notifications locales avant les cours, itinéraires entre campus via Google Maps, thèmes clair et sombre',
+      ],
+    },
+  },
+  {
+    id: 'salon',
+    name: 'Salon Booking',
+    repo: 'salon-booking',
+    year: '2024',
+    lang: 'C#',
+    stack: ['ASP.NET Core 8', 'EF Core', 'SQL Server', 'AutoMapper', 'FluentValidation', 'Swagger', 'xUnit', 'Moq', 'Expo / React Native', 'Firebase'],
+    summary: {
+      en: 'Mobile app to find beauty salons and barbers by category, book a service and leave reviews.',
+      fr: 'Application mobile pour trouver salons de beauté et barbiers par catégorie, réserver une prestation et laisser un avis.',
+    },
+    points: {
+      en: [
+        '.NET 8 Web API with repository pattern, EF Core migrations, AutoMapper DTOs and FluentValidation rules',
+        'xUnit tests on controllers and repositories with Moq and the EF Core in-memory provider',
+        'React Native (Expo) client: categories, sorting, salon details, services, booking modal, favourites and review editing',
+      ],
+      fr: [
+        'API Web .NET 8 avec pattern repository, migrations EF Core, DTO AutoMapper et règles FluentValidation',
+        'Tests xUnit sur contrôleurs et repositories avec Moq et le provider EF Core in-memory',
+        'Client React Native (Expo) : catégories, tri, fiche salon, prestations, réservation, favoris et édition d’avis',
       ],
     },
   },
@@ -127,10 +153,10 @@ export const projects: Project[] = [
   {
     id: 'sporttogether',
     name: 'Sport Together',
-    repo: 'sport-together',
+    repo: 'webdev_sports',
     year: '2026',
     lang: 'TypeScript',
-    stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'Spring Boot', 'REST'],
+    stack: ['React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'Spring Boot', 'Spring Security', 'JWT', 'JPA', 'SQLite', 'Open-Meteo API'],
     team: { en: 'Pair project · web development', fr: 'Projet en binôme · développement web' },
     summary: {
       en: 'Social platform for sharing sport activities, challenges, friendships and badges.',
@@ -138,12 +164,14 @@ export const projects: Project[] = [
     },
     points: {
       en: [
-        'Spring Boot REST back end; React + TypeScript client with protected routes',
-        'Activity feed with interactions, challenges, friend system and badge grid',
+        'Spring Boot REST API secured with Spring Security and JWT, JPA on SQLite',
+        'Activity feed with comments and reactions, challenges, friendships, badges and a stats dashboard',
+        'Weather for each outdoor activity from the Open-Meteo geocoding and forecast APIs',
       ],
       fr: [
-        'Back end REST Spring Boot ; client React + TypeScript avec routes protégées',
-        'Fil d’activités avec interactions, défis, système d’amis et grille de badges',
+        'API REST Spring Boot sécurisée par Spring Security et JWT, JPA sur SQLite',
+        'Fil d’activités avec commentaires et réactions, défis, amis, badges et tableau de bord statistique',
+        'Météo de chaque activité en extérieur via les API de géocodage et de prévision Open-Meteo',
       ],
     },
   },
@@ -291,11 +319,11 @@ export const experience: Job[] = [
 ]
 
 export const skills: { group: T; items: string[] }[] = [
-  { group: { en: 'Back end', fr: 'Back end' }, items: ['C#', '.NET 8', 'ASP.NET Core', 'Entity Framework Core', 'Java', 'Spring Boot', 'Node.js / Express', 'Python', 'FastAPI'] },
-  { group: { en: 'Front end & mobile', fr: 'Front end & mobile' }, items: ['Angular', 'TypeScript', 'React', 'Expo / React Native', 'Tailwind CSS'] },
+  { group: { en: 'Back end', fr: 'Back end' }, items: ['C#', '.NET 8', 'ASP.NET Core', 'Entity Framework Core', 'AutoMapper', 'FluentValidation', 'Java', 'Spring Boot', 'Spring Security / JWT', 'Node.js / Express', 'Python', 'FastAPI'] },
+  { group: { en: 'Front end & mobile', fr: 'Front end & mobile' }, items: ['Angular', 'TypeScript', 'React', 'Expo / React Native', 'Expo Router', 'Tailwind CSS', 'Firebase'] },
   { group: { en: 'Data', fr: 'Données' }, items: ['PostgreSQL', 'SQL Server', 'MongoDB', 'SQLite', 'pandas', 'scikit-learn'] },
   { group: { en: 'AI & documents', fr: 'IA & documents' }, items: ['LLM structured extraction', 'Tesseract OCR', 'Pydantic', 'CSP & search algorithms', 'SHAP'] },
-  { group: { en: 'Delivery', fr: 'Livraison' }, items: ['Docker', 'Azure DevOps', 'GitHub Actions', 'GitLab CI', 'JaCoCo', 'Selenium', 'Git'] },
+  { group: { en: 'Delivery', fr: 'Livraison' }, items: ['Docker', 'Azure DevOps', 'GitHub Actions', 'GitLab CI', 'xUnit', 'Moq', 'JUnit', 'JaCoCo', 'Selenium', 'Swagger', 'Git'] },
   { group: { en: 'IoT & process', fr: 'IoT & processus' }, items: ['Raspberry Pi', 'ESP32 / Arduino', 'MQTT', 'BPMN / Camunda', 'UML', 'RGESN'] },
 ]
 
