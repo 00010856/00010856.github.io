@@ -1,4 +1,3 @@
-// All site content lives here. Edit this file to update the portfolio.
 
 export type Lang = 'en' | 'fr'
 export type T = Record<Lang, string>
@@ -8,8 +7,8 @@ export const profile = {
   handle: 'jeeyun',
   githubUser: '00010856',
   email: 'jeeyun.song@ut-capitole.fr',
-  linkedin: '', // e.g. 'linkedin.com/in/your-profile' (leave empty to hide)
-  cvUrl: '', // e.g. 'cv.pdf' placed in /public (leave empty to show "on request")
+  linkedin: 'linkedin.com/in/jeeyun-song',
+  cvUrl: 'cv.pdf', 
   location: 'Toulouse, France',
   role: {
     en: '.NET full-stack developer · C# · Angular · OCR + LLM pipelines',
