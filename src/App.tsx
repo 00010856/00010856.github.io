@@ -267,12 +267,10 @@ function Body({ section, lang, onOpen }: { section: Section; lang: Lang; onOpen:
     case 'me':
       return (
         <>
-          <Say>{fr ? 'Développeur .NET, étudiant en M2 à Toulouse, et curieux de tout ce qui transforme des données brutes en outils utiles.' : 'A .NET developer, an M2 student in Toulouse, and curious about anything that turns raw data into useful tools.'}</Say>
+          <Say>{fr ? 'Ingénieure logiciel, étudiante en M2 à Toulouse, et curieuse de tout ce qui transforme des données brutes en outils utiles.' : 'A software engineer, an M2 student in Toulouse, and curious about anything that turns raw data into useful tools.'}</Say>
           {profile.bio[lang].map((p) => <p key={p.slice(0, 20)}>{p}</p>)}
           <h3>{fr ? 'Langues' : 'Languages'}</h3>
           <dl className="kv">{languages.map((l) => <div key={l.name.en}><dt>{l.name[lang]}</dt><dd>{l.level[lang]}</dd></div>)}</dl>
-          <h3>{fr ? 'En dehors du code' : 'Outside the code'}</h3>
-          <p>{fr ? 'Je prépare une chaîne YouTube qui explique des concepts d’ingénierie logicielle, comme les index SQL Server en clustered et non-clustered.' : 'I am building a YouTube channel that explains software engineering concepts, such as clustered vs non-clustered SQL Server indexes.'}</p>
         </>
       )
     case 'internship':
@@ -283,10 +281,10 @@ function Body({ section, lang, onOpen }: { section: Section; lang: Lang; onOpen:
             <div><dt>{fr ? 'Durée' : 'Length'}</dt><dd>{fr ? '6 mois (stage de fin d’études M2 MIAGE)' : '6 months (end-of-studies M2 MIAGE internship)'}</dd></div>
             <div><dt>{fr ? 'Début' : 'Start'}</dt><dd>{fr ? '22 mars 2027' : '22 March 2027'}</dd></div>
             <div><dt>{fr ? 'Lieu' : 'Where'}</dt><dd>{fr ? 'Toulouse ou Paris, ou à distance à l’étranger' : 'Toulouse or Paris, or fully remote abroad'}</dd></div>
-            <div><dt>{fr ? 'Rôles' : 'Roles'}</dt><dd>{fr ? 'Back end / full-stack .NET, ingénierie IA & logicielle, UI/UX' : 'Back end / full-stack .NET, AI & software engineering, UI/UX'}</dd></div>
+            <div><dt>{fr ? 'Rôles' : 'Roles'}</dt><dd>{fr ? 'Full-stack, ingénierie IA & logicielle, UI/UX' : 'Full-stack, AI & software engineering, UI/UX'}</dd></div>
             <div><dt>{fr ? 'Langues de travail' : 'Working languages'}</dt><dd>{fr ? 'Anglais, français, coréen' : 'English, French, Korean'}</dd></div>
           </dl>
-          <p>{fr ? 'Ce que j’apporte : de l’expérience pro sur des back ends en production, l’habitude des tests et de la CI, et l’envie de travailler sur des pipelines de données et d’IA concrets.' : 'What I bring: professional experience on production back ends, a habit of tests and CI, and a real interest in practical data and AI pipelines.'}</p>
+          <p>{fr ? 'Ce que j’apporte : des projets full-stack menés de bout en bout, l’habitude des tests et de la CI, et l’envie de travailler sur des pipelines de données et d’IA concrets.' : 'What I bring: full-stack projects built end to end, a habit of tests and CI, and a real interest in practical data and AI pipelines.'}</p>
           <p><button className="link" onClick={() => onOpen('contact')}>{fr ? 'Me contacter' : 'Get in touch'}</button></p>
         </>
       )

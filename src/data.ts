@@ -1,4 +1,4 @@
-
+// All site content lives here. Edit this file to update the portfolio.
 export type Lang = 'en' | 'fr'
 export type T = Record<Lang, string>
 
@@ -11,8 +11,8 @@ export const profile = {
   cvUrl: 'cv.pdf', 
   location: 'Toulouse, France',
   role: {
-    en: '.NET full-stack developer · C# · Angular · OCR + LLM pipelines',
-    fr: 'Développeur full-stack .NET · C# · Angular · pipelines OCR + LLM',
+    en: 'Software engineer · AI & full-stack · Python, Java, TypeScript',
+    fr: 'Ingénieure logiciel · IA & full-stack · Python, Java, TypeScript',
   } as T,
   status: {
     en: 'Open to a 6-month internship from 22 March 2027',
@@ -20,14 +20,14 @@ export const profile = {
   } as T,
   bio: {
     en: [
-      'Master 2 student in MIAGE Innovative Information Systems (2IS) at Université Toulouse Capitole, with about six years of professional IT experience. I build back ends, APIs and the web apps that sit on top of them, mostly in C#, ASP.NET Core and Angular.',
-      'My current project is the Maintenance Records Extractor: an OCR + LLM pipeline that turns scanned work orders into validated, queryable records, with schema validation, a self-repair loop and a measured accuracy baseline.',
-      'Around it: IoT with Raspberry Pi and MQTT, Spring Boot back ends, React and Expo clients, and applied machine learning. I am looking for an internship where clean architecture and shipped features matter equally.',
+      'Master 2 student in MIAGE Innovative Information Systems (2IS) at Université Toulouse Capitole. I build full-stack applications and AI pipelines: Spring Boot and ASP.NET Core back ends, React and React Native front ends, and Python for data and LLM work.',
+      'My current project is the Maintenance Records Extractor: an OCR + LLM pipeline that turns scanned work orders into validated, queryable records, with schema validation, a self-repair loop and 97.2% field accuracy with a model running locally.',
+      'Around it: IoT with Raspberry Pi and MQTT, process automation with Camunda, and applied machine learning. I am looking for an internship where clean architecture and shipped features matter equally.',
     ],
     fr: [
-      'Étudiant en Master 2 MIAGE Systèmes d’Information Innovants (2IS) à l’Université Toulouse Capitole, avec environ six ans d’expérience professionnelle en informatique. Je construis des back ends, des API et les applications web qui les consomment, surtout en C#, ASP.NET Core et Angular.',
-      'Mon projet du moment est le Maintenance Records Extractor : un pipeline OCR + LLM qui transforme des bons d’intervention scannés en données validées et requêtables, avec validation par schéma, boucle d’auto-correction et une mesure de précision de référence.',
-      'À côté : IoT avec Raspberry Pi et MQTT, back ends Spring Boot, clients React et Expo, et machine learning appliqué. Je cherche un stage où une architecture propre compte autant que les fonctionnalités livrées.',
+      'Étudiante en Master 2 MIAGE Systèmes d’Information Innovants (2IS) à l’Université Toulouse Capitole. Je construis des applications full-stack et des pipelines d’IA : back ends Spring Boot et ASP.NET Core, front ends React et React Native, et Python pour la donnée et les LLM.',
+      'Mon projet du moment est le Maintenance Records Extractor : un pipeline OCR + LLM qui transforme des bons d’intervention scannés en données validées et requêtables, avec validation par schéma, boucle d’auto-correction et 97,2 % de précision par champ avec un modèle exécuté en local.',
+      'À côté : IoT avec Raspberry Pi et MQTT, automatisation de processus avec Camunda, et machine learning appliqué. Je cherche un stage où une architecture propre compte autant que les fonctionnalités livrées.',
     ],
   } as Record<Lang, string[]>,
 }
@@ -63,13 +63,13 @@ export const projects: Project[] = [
         'Ingests photos, scanned and digital PDFs; preprocesses images before Tesseract and keeps OCR confidence',
         'Provider-agnostic extraction (OpenAI-compatible, local Ollama, Anthropic) against a Pydantic JSON Schema',
         'Business-rule validation with one self-repair round; low-confidence records flagged for human review',
-        'Exports CSV, JSONL audit trail and SQLite; field-level evaluation on a labelled sample set (regex baseline 64.8%)',
+        'Field accuracy 97.2% with a local Qwen2.5-7B model vs 63.9% for a regex baseline, on a labelled scan set',
       ],
       fr: [
         'Ingestion de photos, PDF scannés et natifs ; prétraitement d’image avant Tesseract, confiance OCR conservée',
         'Extraction indépendante du fournisseur (compatible OpenAI, Ollama en local, Anthropic) contre un JSON Schema Pydantic',
         'Validation par règles métier avec un tour d’auto-correction ; les cas douteux sont signalés pour revue humaine',
-        'Export CSV, JSONL d’audit et SQLite ; évaluation champ par champ sur un jeu annoté (baseline regex 64,8 %)',
+        'Précision par champ de 97,2 % avec un modèle Qwen2.5-7B local, contre 63,9 % pour une baseline regex',
       ],
     },
   },
@@ -295,7 +295,7 @@ export type Job = { title: T; org: string; when: string; points: Record<Lang, st
 
 export const experience: Job[] = [
   {
-    title: { en: 'Backend Software Engineer', fr: 'Ingénieur logiciel backend' },
+    title: { en: 'Backend Software Engineer', fr: 'Ingénieure logiciel backend' },
     org: 'Karrot (Danggeun Market)',
     when: '2025',
     points: {
@@ -304,7 +304,7 @@ export const experience: Job[] = [
     },
   },
   {
-    title: { en: 'Project presenter', fr: 'Présentateur de projet' },
+    title: { en: 'Project presenter', fr: 'Présentatrice de projet' },
     org: 'GameDev Goethe · Goethe-Institut Uzbekistan',
     when: '2023',
     points: { en: ['Presented the Voca Learn educational game'], fr: ['Présentation du jeu éducatif Voca Learn'] },
@@ -318,11 +318,11 @@ export const experience: Job[] = [
 ]
 
 export const skills: { group: T; items: string[] }[] = [
-  { group: { en: 'Back end', fr: 'Back end' }, items: ['C#', '.NET 8', 'ASP.NET Core', 'Entity Framework Core', 'AutoMapper', 'FluentValidation', 'Java', 'Spring Boot', 'Spring Security / JWT', 'Node.js / Express', 'Python', 'FastAPI'] },
-  { group: { en: 'Front end & mobile', fr: 'Front end & mobile' }, items: ['Angular', 'TypeScript', 'React', 'Expo / React Native', 'Expo Router', 'Tailwind CSS', 'Firebase'] },
+  { group: { en: 'Back end', fr: 'Back end' }, items: ['Python', 'FastAPI', 'Java', 'Spring Boot', 'Spring Security / JWT', 'C#', 'ASP.NET Core', 'Entity Framework Core', 'Node.js / Express'] },
+  { group: { en: 'Front end & mobile', fr: 'Front end & mobile' }, items: ['TypeScript', 'React', 'React Native / Expo', 'Tailwind CSS', 'Thymeleaf', 'Firebase'] },
   { group: { en: 'Data', fr: 'Données' }, items: ['PostgreSQL', 'SQL Server', 'MongoDB', 'SQLite', 'pandas', 'scikit-learn'] },
   { group: { en: 'AI & documents', fr: 'IA & documents' }, items: ['LLM structured extraction', 'Tesseract OCR', 'Pydantic', 'CSP & search algorithms', 'SHAP'] },
-  { group: { en: 'Delivery', fr: 'Livraison' }, items: ['Docker', 'Azure DevOps', 'GitHub Actions', 'GitLab CI', 'xUnit', 'Moq', 'JUnit', 'JaCoCo', 'Selenium', 'Swagger', 'Git'] },
+  { group: { en: 'Delivery', fr: 'Livraison' }, items: ['Git', 'GitHub Actions', 'GitLab CI', 'Docker', 'pytest', 'xUnit', 'JaCoCo', 'Selenium', 'Swagger'] },
   { group: { en: 'IoT & process', fr: 'IoT & processus' }, items: ['Raspberry Pi', 'ESP32 / Arduino', 'MQTT', 'BPMN / Camunda', 'UML', 'RGESN'] },
 ]
 
