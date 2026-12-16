@@ -8,7 +8,7 @@ export const profile = {
   githubUser: '00010856',
   email: 'jeeyun.song@ut-capitole.fr',
   linkedin: 'linkedin.com/in/jeeyun-song',
-  cvUrl: 'cv.pdf', 
+  cvUrl: 'cv.pdf?v=20261216',
   location: 'Toulouse, France',
   role: {
     en: 'Software engineer · AI & full-stack · Python, Java, TypeScript',
